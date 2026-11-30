@@ -52,3 +52,7 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+# insight:
+# This script generates a synthetic dataset of employee experience indicators, including goal attainment and pulse scores, across different departments. It saves the data to a CSV file and creates a dashboard visualizing average metrics and distributions without ranking individual employees. The purpose is to provide an illustrative overview of workforce experience rather than making personnel decisions.
