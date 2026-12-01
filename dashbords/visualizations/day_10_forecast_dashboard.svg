@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000" role="img" aria-labelledby="title description">
+<title id="title">Revenue forecast backtest</title>
+<desc id="description">Seasonal-naive baseline with a reserved 12-month holdout  |  synthetic revenue, not financial advice</desc>
+<rect width="100%" height="100%" fill="#f3f6fa"/>
+<text x="48.0" y="62.0" font-size="28" fill="#12233f" font-weight="750" text-anchor="start">Revenue forecast backtest</text>
+<text x="48.0" y="91.0" font-size="13" fill="#526174" font-weight="400" text-anchor="start">Seasonal-naive baseline with a reserved 12-month holdout  |  synthetic revenue, not financial advice</text>
+<rect x="48.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="66.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">TRAINING MONTHS</text>
+<text x="66.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">36</text>
+<text x="66.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">2023–2025</text>
+<rect x="388.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="406.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">HOLDOUT MONTHS</text>
+<text x="406.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">12</text>
+<text x="406.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">reserved from fitting</text>
+<rect x="728.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="746.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">HOLDOUT MAPE</text>
+<text x="746.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">3.5%</text>
+<text x="746.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">mean absolute percentage error</text>
+<rect x="1068.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="1086.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">NEXT-YEAR ESTIMATE</text>
+<text x="1086.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">$445,751</text>
+<text x="1086.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">illustrative baseline</text>
+<rect x="48" y="246" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="72.0" y="282.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Holdout actual versus forecast</text>
+<line x1="102" y1="312.0" x2="684" y2="312.0" stroke="#edf1f5"/>
+<text x="93.0" y="316.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">54k</text>
+<line x1="102" y1="363.8" x2="684" y2="363.8" stroke="#edf1f5"/>
+<text x="93.0" y="367.8" font-size="10" fill="#526174" font-weight="400" text-anchor="end">47k</text>
+<line x1="102" y1="415.5" x2="684" y2="415.5" stroke="#edf1f5"/>
+<text x="93.0" y="419.5" font-size="10" fill="#526174" font-weight="400" text-anchor="end">40k</text>
+<line x1="102" y1="467.2" x2="684" y2="467.2" stroke="#edf1f5"/>
+<text x="93.0" y="471.2" font-size="10" fill="#526174" font-weight="400" text-anchor="end">32k</text>
+<line x1="102" y1="519.0" x2="684" y2="519.0" stroke="#edf1f5"/>
+<text x="93.0" y="523.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">25k</text>
+<polyline points="102.0,499.0 154.9,478.0 207.8,458.2 260.7,451.0 313.6,453.7 366.5,416.5 419.5,454.7 472.4,449.3 525.3,415.3 578.2,404.7 631.1,394.3 684.0,343.2" fill="none" stroke="#2563eb" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="592" cy="301" r="4" fill="#2563eb"/>
+<text x="602.0" y="305.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">Actual</text>
+<polyline points="102.0,494.8 154.9,476.4 207.8,455.3 260.7,452.5 313.6,432.1 366.5,428.5 419.5,462.0 472.4,443.5 525.3,420.6 578.2,429.5 631.1,376.5 684.0,332.0" fill="none" stroke="#0f766e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="686" cy="301" r="4" fill="#0f766e"/>
+<text x="696.0" y="305.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">Forecast</text>
+<text x="102.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2026-01</text>
+<text x="419.5" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2026-07</text>
+<text x="684.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2026-12</text>
+<rect x="732" y="246" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="756.0" y="282.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Monthly forecast error</text>
+<line x1="786" y1="312.0" x2="1368" y2="312.0" stroke="#edf1f5"/>
+<text x="777.0" y="316.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">3.4k</text>
+<line x1="786" y1="363.8" x2="1368" y2="363.8" stroke="#edf1f5"/>
+<text x="777.0" y="367.8" font-size="10" fill="#526174" font-weight="400" text-anchor="end">1.6k</text>
+<line x1="786" y1="415.5" x2="1368" y2="415.5" stroke="#edf1f5"/>
+<text x="777.0" y="419.5" font-size="10" fill="#526174" font-weight="400" text-anchor="end">-246.7</text>
+<line x1="786" y1="467.2" x2="1368" y2="467.2" stroke="#edf1f5"/>
+<text x="777.0" y="471.2" font-size="10" fill="#526174" font-weight="400" text-anchor="end">-2.1k</text>
+<line x1="786" y1="519.0" x2="1368" y2="519.0" stroke="#edf1f5"/>
+<text x="777.0" y="523.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">-3.9k</text>
+<rect x="796.2" y="391.9" width="28.1" height="16.5" rx="4" fill="#2563eb"/>
+<text x="810.2" y="408.9" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">577.0</text>
+<rect x="844.7" y="402.4" width="28.1" height="6.1" rx="4" fill="#2563eb"/>
+<text x="858.8" y="419.4" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">211.5</text>
+<rect x="893.2" y="397.0" width="28.1" height="11.4" rx="4" fill="#2563eb"/>
+<text x="907.2" y="414.0" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">398.2</text>
+<rect x="941.7" y="408.4" width="28.1" height="6.0" rx="4" fill="#2563eb"/>
+<text x="955.8" y="409.4" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">-208.9</text>
+<rect x="990.2" y="322.3" width="28.1" height="86.1" rx="4" fill="#2563eb"/>
+<text x="1004.2" y="339.3" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">3.0k</text>
+<rect x="1038.7" y="408.4" width="28.1" height="47.7" rx="4" fill="#2563eb"/>
+<text x="1052.8" y="451.1" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">-1.7k</text>
+<rect x="1087.2" y="408.4" width="28.1" height="29.0" rx="4" fill="#2563eb"/>
+<text x="1101.2" y="432.4" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">-1.0k</text>
+<rect x="1135.7" y="385.6" width="28.1" height="22.9" rx="4" fill="#2563eb"/>
+<text x="1149.8" y="402.6" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">797.5</text>
+<rect x="1184.2" y="408.4" width="28.1" height="21.4" rx="4" fill="#2563eb"/>
+<text x="1198.2" y="424.8" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">-746.1</text>
+<rect x="1232.7" y="408.4" width="28.1" height="98.7" rx="4" fill="#2563eb"/>
+<text x="1246.8" y="502.2" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">-3.4k</text>
+<rect x="1281.2" y="337.6" width="28.1" height="70.9" rx="4" fill="#2563eb"/>
+<text x="1295.2" y="354.6" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">2.5k</text>
+<rect x="1329.7" y="364.1" width="28.1" height="44.3" rx="4" fill="#2563eb"/>
+<text x="1343.8" y="381.1" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">1.5k</text>
+<text x="786.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">M01</text>
+<text x="1103.5" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">M07</text>
+<text x="1368.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">M12</text>
+<rect x="48" y="579" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="72.0" y="615.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Average revenue by calendar month</text>
+<line x1="102" y1="645.0" x2="684" y2="645.0" stroke="#edf1f5"/>
+<text x="93.0" y="649.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">44k</text>
+<line x1="102" y1="696.8" x2="684" y2="696.8" stroke="#edf1f5"/>
+<text x="93.0" y="700.8" font-size="10" fill="#526174" font-weight="400" text-anchor="end">33k</text>
+<line x1="102" y1="748.5" x2="684" y2="748.5" stroke="#edf1f5"/>
+<text x="93.0" y="752.5" font-size="10" fill="#526174" font-weight="400" text-anchor="end">22k</text>
+<line x1="102" y1="800.2" x2="684" y2="800.2" stroke="#edf1f5"/>
+<text x="93.0" y="804.2" font-size="10" fill="#526174" font-weight="400" text-anchor="end">11k</text>
+<line x1="102" y1="852.0" x2="684" y2="852.0" stroke="#edf1f5"/>
+<text x="93.0" y="856.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">0</text>
+<rect x="112.2" y="745.7" width="28.1" height="106.3" rx="4" fill="#2563eb"/>
+<text x="126.2" y="762.7" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">23k</text>
+<rect x="160.7" y="738.5" width="28.1" height="113.5" rx="4" fill="#2563eb"/>
+<text x="174.8" y="755.5" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">24k</text>
+<rect x="209.2" y="731.2" width="28.1" height="120.8" rx="4" fill="#2563eb"/>
+<text x="223.2" y="748.2" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">26k</text>
+<rect x="257.7" y="727.0" width="28.1" height="125.0" rx="4" fill="#2563eb"/>
+<text x="271.8" y="744.0" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">27k</text>
+<rect x="306.2" y="719.5" width="28.1" height="132.5" rx="4" fill="#2563eb"/>
+<text x="320.2" y="736.5" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">28k</text>
+<rect x="354.7" y="712.6" width="28.1" height="139.4" rx="4" fill="#2563eb"/>
+<text x="368.8" y="729.6" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">30k</text>
+<rect x="403.2" y="727.0" width="28.1" height="125.0" rx="4" fill="#2563eb"/>
+<text x="417.2" y="744.0" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">27k</text>
+<rect x="451.7" y="718.4" width="28.1" height="133.6" rx="4" fill="#2563eb"/>
+<text x="465.8" y="735.4" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">29k</text>
+<rect x="500.2" y="707.9" width="28.1" height="144.1" rx="4" fill="#2563eb"/>
+<text x="514.2" y="724.9" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">31k</text>
+<rect x="548.7" y="703.1" width="28.1" height="148.9" rx="4" fill="#2563eb"/>
+<text x="562.8" y="720.1" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">32k</text>
+<rect x="597.2" y="688.0" width="28.1" height="164.0" rx="4" fill="#2563eb"/>
+<text x="611.2" y="705.0" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">35k</text>
+<rect x="645.7" y="667.2" width="28.1" height="184.8" rx="4" fill="#2563eb"/>
+<text x="659.8" y="684.2" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">40k</text>
+<text x="102.0" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Jan</text>
+<text x="419.5" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Jul</text>
+<text x="684.0" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Dec</text>
+<rect x="732" y="579" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="756.0" y="615.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Annual revenue</text>
+<line x1="786" y1="645.0" x2="1368" y2="645.0" stroke="#edf1f5"/>
+<text x="777.0" y="649.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">499k</text>
+<line x1="786" y1="696.8" x2="1368" y2="696.8" stroke="#edf1f5"/>
+<text x="777.0" y="700.8" font-size="10" fill="#526174" font-weight="400" text-anchor="end">374k</text>
+<line x1="786" y1="748.5" x2="1368" y2="748.5" stroke="#edf1f5"/>
+<text x="777.0" y="752.5" font-size="10" fill="#526174" font-weight="400" text-anchor="end">250k</text>
+<line x1="786" y1="800.2" x2="1368" y2="800.2" stroke="#edf1f5"/>
+<text x="777.0" y="804.2" font-size="10" fill="#526174" font-weight="400" text-anchor="end">125k</text>
+<line x1="786" y1="852.0" x2="1368" y2="852.0" stroke="#edf1f5"/>
+<text x="777.0" y="856.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">0</text>
+<rect x="836.8" y="747.4" width="44.0" height="104.6" rx="4" fill="#2563eb"/>
+<text x="858.8" y="764.4" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">252k</text>
+<rect x="982.2" y="720.8" width="44.0" height="131.2" rx="4" fill="#2563eb"/>
+<text x="1004.2" y="737.8" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">316k</text>
+<rect x="1127.8" y="689.9" width="44.0" height="162.1" rx="4" fill="#2563eb"/>
+<text x="1149.8" y="706.9" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">391k</text>
+<rect x="1273.2" y="667.2" width="44.0" height="184.8" rx="4" fill="#2563eb"/>
+<text x="1295.2" y="684.2" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">446k</text>
+<text x="786.0" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2023</text>
+<text x="1174.0" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2025</text>
+<text x="1368.0" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2026 forecast</text>
+<text x="48.0" y="928.0" font-size="11" fill="#64748b" font-weight="400" text-anchor="start">DEMO DATA  •  Illustrative analysis only; not operational, financial, clinical, or personnel advice.</text>
+<text x="1392.0" y="928.0" font-size="10" fill="#64748b" font-weight="400" text-anchor="end">ANALYTICS PROJECTS  /  PYTHON</text>
+</svg>
