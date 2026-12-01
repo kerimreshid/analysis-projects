@@ -55,3 +55,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# insight:
+# This script simulates a dataset of patient admissions, including age, diagnosis, length of stay, and discharge outcomes. It saves the data to a CSV file and generates a dashboard visualizing monthly admissions, diagnosis distribution, discharge outcomes, and age group distributions. The purpose is to illustrate aggregate patterns in healthcare data without providing clinical guidance or advice.
