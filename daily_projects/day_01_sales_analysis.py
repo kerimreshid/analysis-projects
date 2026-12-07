@@ -47,3 +47,7 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+# Insight
+# The sales analysis dashboard provides a comprehensive overview of the company's performance over the past year. The monthly revenue trend indicates a steady increase, with notable growth in the final quarter. The category mix reveals that Technology and Home products are the primary revenue drivers, while regional performance shows that the North and South regions contribute significantly to overall sales. This analysis can inform strategic decisions regarding product focus and regional marketing efforts.
