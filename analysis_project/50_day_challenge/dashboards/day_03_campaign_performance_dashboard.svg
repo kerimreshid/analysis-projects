@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000" role="img" aria-labelledby="title description">
+<title id="title">Day 03 | Campaign performance</title>
+<desc id="description">24-month attributed revenue review  |  deterministic synthetic data</desc>
+<rect width="100%" height="100%" fill="#f3f6fa"/>
+<text x="48.0" y="62.0" font-size="28" fill="#12233f" font-weight="750" text-anchor="start">Day 03 | Campaign performance</text>
+<text x="48.0" y="91.0" font-size="13" fill="#526174" font-weight="400" text-anchor="start">24-month attributed revenue review  |  deterministic synthetic data</text>
+<rect x="48.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="66.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">OBSERVATIONS</text>
+<text x="66.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">288</text>
+<text x="66.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">monthly category-segment records</text>
+<rect x="388.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="406.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">LATEST PERIOD</text>
+<text x="406.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">$132,170.43</text>
+<text x="406.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">2026-12</text>
+<rect x="728.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="746.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">CHANGE</text>
+<text x="746.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">+57.0%</text>
+<text x="746.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">2025-01 to 2026-12</text>
+<rect x="1068.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="1086.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">TOP CATEGORY</text>
+<text x="1086.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">Partner</text>
+<text x="1086.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">$756,543.03 across period</text>
+<rect x="48" y="246" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="72.0" y="282.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Monthly trend and benchmark</text>
+<line x1="102" y1="312.0" x2="684" y2="312.0" stroke="#edf1f5"/>
+<text x="93.0" y="316.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">171k</text>
+<line x1="102" y1="363.8" x2="684" y2="363.8" stroke="#edf1f5"/>
+<text x="93.0" y="367.8" font-size="10" fill="#526174" font-weight="400" text-anchor="end">146k</text>
+<line x1="102" y1="415.5" x2="684" y2="415.5" stroke="#edf1f5"/>
+<text x="93.0" y="419.5" font-size="10" fill="#526174" font-weight="400" text-anchor="end">121k</text>
+<line x1="102" y1="467.2" x2="684" y2="467.2" stroke="#edf1f5"/>
+<text x="93.0" y="471.2" font-size="10" fill="#526174" font-weight="400" text-anchor="end">95k</text>
+<line x1="102" y1="519.0" x2="684" y2="519.0" stroke="#edf1f5"/>
+<text x="93.0" y="523.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">70k</text>
+<polyline points="102.0,490.2 127.3,461.5 152.6,427.8 177.9,428.5 203.2,408.0 228.5,448.3 253.8,437.0 279.1,472.1 304.4,499.0 329.7,497.4 355.0,478.3 380.3,463.7 405.7,406.5 431.0,373.5 456.3,374.6 481.6,366.6 506.9,353.7 532.2,362.2 557.5,402.8 582.8,429.2 608.1,421.3 633.4,442.6 658.7,430.5 684.0,392.1" fill="none" stroke="#2563eb" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="592" cy="301" r="4" fill="#2563eb"/>
+<text x="602.0" y="305.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">Observed</text>
+<polyline points="102.0,478.6 127.3,450.4 152.6,427.1 177.9,414.0 203.2,413.8 228.5,425.7 253.8,445.6 279.1,466.7 304.4,481.9 329.7,485.0 355.0,473.2 380.3,447.3 405.7,412.5 431.0,376.3 456.3,347.3 481.6,332.0 506.9,333.9 532.2,351.7 557.5,379.4 582.8,408.5 608.1,429.5 633.4,434.8 658.7,420.8 684.0,389.1" fill="none" stroke="#0f766e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="686" cy="301" r="4" fill="#0f766e"/>
+<text x="696.0" y="305.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">Benchmark</text>
+<text x="102.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2025-01</text>
+<text x="405.7" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2026-01</text>
+<text x="684.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2026-12</text>
+<rect x="732" y="246" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="756.0" y="282.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">By category ($)</text>
+<line x1="786" y1="312.0" x2="1368" y2="312.0" stroke="#edf1f5"/>
+<text x="777.0" y="316.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">847k</text>
+<line x1="786" y1="363.8" x2="1368" y2="363.8" stroke="#edf1f5"/>
+<text x="777.0" y="367.8" font-size="10" fill="#526174" font-weight="400" text-anchor="end">635k</text>
+<line x1="786" y1="415.5" x2="1368" y2="415.5" stroke="#edf1f5"/>
+<text x="777.0" y="419.5" font-size="10" fill="#526174" font-weight="400" text-anchor="end">424k</text>
+<line x1="786" y1="467.2" x2="1368" y2="467.2" stroke="#edf1f5"/>
+<text x="777.0" y="471.2" font-size="10" fill="#526174" font-weight="400" text-anchor="end">212k</text>
+<line x1="786" y1="519.0" x2="1368" y2="519.0" stroke="#edf1f5"/>
+<text x="777.0" y="523.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">0</text>
+<rect x="836.8" y="361.0" width="44.0" height="158.0" rx="4" fill="#2563eb"/>
+<text x="858.8" y="378.0" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">647k</text>
+<rect x="982.2" y="360.6" width="44.0" height="158.4" rx="4" fill="#2563eb"/>
+<text x="1004.2" y="377.6" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">648k</text>
+<rect x="1127.8" y="347.6" width="44.0" height="171.4" rx="4" fill="#2563eb"/>
+<text x="1149.8" y="364.6" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">702k</text>
+<rect x="1273.2" y="334.2" width="44.0" height="184.8" rx="4" fill="#2563eb"/>
+<text x="1295.2" y="351.2" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">757k</text>
+<text x="786.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Search</text>
+<text x="1174.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Email</text>
+<text x="1368.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Partner</text>
+<rect x="48" y="579" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="72.0" y="615.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">By segment ($)</text>
+<line x1="102" y1="645.0" x2="684" y2="645.0" stroke="#edf1f5"/>
+<text x="93.0" y="649.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">1.1M</text>
+<line x1="102" y1="696.8" x2="684" y2="696.8" stroke="#edf1f5"/>
+<text x="93.0" y="700.8" font-size="10" fill="#526174" font-weight="400" text-anchor="end">796k</text>
+<line x1="102" y1="748.5" x2="684" y2="748.5" stroke="#edf1f5"/>
+<text x="93.0" y="752.5" font-size="10" fill="#526174" font-weight="400" text-anchor="end">530k</text>
+<line x1="102" y1="800.2" x2="684" y2="800.2" stroke="#edf1f5"/>
+<text x="93.0" y="804.2" font-size="10" fill="#526174" font-weight="400" text-anchor="end">265k</text>
+<line x1="102" y1="852.0" x2="684" y2="852.0" stroke="#edf1f5"/>
+<text x="93.0" y="856.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">0</text>
+<rect x="177.0" y="677.8" width="44.0" height="174.2" rx="4" fill="#2563eb"/>
+<text x="199.0" y="694.8" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">893k</text>
+<rect x="371.0" y="673.8" width="44.0" height="178.2" rx="4" fill="#2563eb"/>
+<text x="393.0" y="690.8" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">913k</text>
+<rect x="565.0" y="667.2" width="44.0" height="184.8" rx="4" fill="#2563eb"/>
+<text x="587.0" y="684.2" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">947k</text>
+<text x="102.0" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Awareness</text>
+<text x="393.0" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Consideration</text>
+<text x="684.0" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Conversion</text>
+<rect x="732" y="579" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="756.0" y="615.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Observed vs benchmark</text>
+<text x="786.0" y="635.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">Benchmark ($)</text>
+<text x="1368.0" y="879.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">Observed ($)</text>
+<line x1="786" y1="645.0" x2="1368" y2="645.0" stroke="#edf1f5"/>
+<line x1="786" y1="696.8" x2="1368" y2="696.8" stroke="#edf1f5"/>
+<line x1="786" y1="748.5" x2="1368" y2="748.5" stroke="#edf1f5"/>
+<line x1="786" y1="800.2" x2="1368" y2="800.2" stroke="#edf1f5"/>
+<line x1="786" y1="852.0" x2="1368" y2="852.0" stroke="#edf1f5"/>
+<circle cx="810.3" cy="839.6" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="917.7" cy="798.7" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1006.2" cy="750.6" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1056.0" cy="751.7" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1056.9" cy="722.4" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1011.6" cy="779.9" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="936.1" cy="763.8" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="855.6" cy="813.7" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="797.9" cy="852.0" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="786.0" cy="849.8" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="831.1" cy="822.5" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="929.4" cy="801.7" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1061.9" cy="720.3" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1199.4" cy="673.2" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1310.1" cy="674.8" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1368.0" cy="663.3" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1360.7" cy="645.0" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1293.4" cy="657.1" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1187.7" cy="715.0" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1077.0" cy="752.6" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="997.2" cy="741.3" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="977.2" cy="771.6" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1030.4" cy="754.4" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1150.8" cy="699.8" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<text x="48.0" y="928.0" font-size="11" fill="#64748b" font-weight="400" text-anchor="start">DEMO DATA  •  Illustrative analysis only; not operational, financial, clinical, or personnel advice.</text>
+<text x="1392.0" y="928.0" font-size="10" fill="#64748b" font-weight="400" text-anchor="end">ANALYTICS PROJECTS  /  PYTHON</text>
+</svg>
