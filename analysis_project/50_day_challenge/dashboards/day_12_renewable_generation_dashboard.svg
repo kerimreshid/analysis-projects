@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000" role="img" aria-labelledby="title description">
+<title id="title">Day 12 | Renewable generation</title>
+<desc id="description">24-month generation review  |  deterministic synthetic data</desc>
+<rect width="100%" height="100%" fill="#f3f6fa"/>
+<text x="48.0" y="62.0" font-size="28" fill="#12233f" font-weight="750" text-anchor="start">Day 12 | Renewable generation</text>
+<text x="48.0" y="91.0" font-size="13" fill="#526174" font-weight="400" text-anchor="start">24-month generation review  |  deterministic synthetic data</text>
+<rect x="48.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="66.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">OBSERVATIONS</text>
+<text x="66.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">288</text>
+<text x="66.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">monthly category-segment records</text>
+<rect x="388.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="406.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">LATEST PERIOD</text>
+<text x="406.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">97,732.7 MWh</text>
+<text x="406.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">2026-12</text>
+<rect x="728.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="746.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">CHANGE</text>
+<text x="746.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">+18.9%</text>
+<text x="746.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">2025-01 to 2026-12</text>
+<rect x="1068.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="1086.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">TOP CATEGORY</text>
+<text x="1086.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">Storage</text>
+<text x="1086.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">650,796.6 MWh across period</text>
+<rect x="48" y="246" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="72.0" y="282.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Monthly trend and benchmark</text>
+<line x1="102" y1="312.0" x2="684" y2="312.0" stroke="#edf1f5"/>
+<text x="93.0" y="316.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">156k</text>
+<line x1="102" y1="363.8" x2="684" y2="363.8" stroke="#edf1f5"/>
+<text x="93.0" y="367.8" font-size="10" fill="#526174" font-weight="400" text-anchor="end">132k</text>
+<line x1="102" y1="415.5" x2="684" y2="415.5" stroke="#edf1f5"/>
+<text x="93.0" y="419.5" font-size="10" fill="#526174" font-weight="400" text-anchor="end">108k</text>
+<line x1="102" y1="467.2" x2="684" y2="467.2" stroke="#edf1f5"/>
+<text x="93.0" y="471.2" font-size="10" fill="#526174" font-weight="400" text-anchor="end">84k</text>
+<line x1="102" y1="519.0" x2="684" y2="519.0" stroke="#edf1f5"/>
+<text x="93.0" y="523.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">59k</text>
+<polyline points="102.0,470.1 127.3,438.8 152.6,411.7 177.9,398.5 203.2,403.1 228.5,418.8 253.8,448.9 279.1,472.6 304.4,486.9 329.7,499.0 355.0,494.0 380.3,462.1 405.7,418.6 431.0,393.0 456.3,362.5 481.6,332.0 506.9,336.5 532.2,387.7 557.5,409.0 582.8,430.0 608.1,463.3 633.4,473.6 658.7,466.1 684.0,436.8" fill="none" stroke="#2563eb" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="592" cy="301" r="4" fill="#2563eb"/>
+<text x="602.0" y="305.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">Observed</text>
+<polyline points="102.0,456.4 127.3,423.9 152.6,398.3 177.9,385.9 203.2,389.6 228.5,408.1 253.8,435.8 279.1,464.6 304.4,485.6 329.7,492.0 355.0,480.5 380.3,452.9 405.7,415.2 431.0,376.5 456.3,346.4 481.6,332.4 506.9,337.8 532.2,360.8 557.5,394.7 582.8,429.6 608.1,455.1 633.4,463.1 658.7,450.1 684.0,417.9" fill="none" stroke="#0f766e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="686" cy="301" r="4" fill="#0f766e"/>
+<text x="696.0" y="305.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">Benchmark</text>
+<text x="102.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2025-01</text>
+<text x="405.7" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2026-01</text>
+<text x="684.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2026-12</text>
+<rect x="732" y="246" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="756.0" y="282.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">By category (MWh)</text>
+<line x1="786" y1="312.0" x2="1368" y2="312.0" stroke="#edf1f5"/>
+<text x="777.0" y="316.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">729k</text>
+<line x1="786" y1="363.8" x2="1368" y2="363.8" stroke="#edf1f5"/>
+<text x="777.0" y="367.8" font-size="10" fill="#526174" font-weight="400" text-anchor="end">547k</text>
+<line x1="786" y1="415.5" x2="1368" y2="415.5" stroke="#edf1f5"/>
+<text x="777.0" y="419.5" font-size="10" fill="#526174" font-weight="400" text-anchor="end">364k</text>
+<line x1="786" y1="467.2" x2="1368" y2="467.2" stroke="#edf1f5"/>
+<text x="777.0" y="471.2" font-size="10" fill="#526174" font-weight="400" text-anchor="end">182k</text>
+<line x1="786" y1="519.0" x2="1368" y2="519.0" stroke="#edf1f5"/>
+<text x="777.0" y="523.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">0</text>
+<rect x="836.8" y="357.8" width="44.0" height="161.2" rx="4" fill="#2563eb"/>
+<text x="858.8" y="374.8" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">568k</text>
+<rect x="982.2" y="352.8" width="44.0" height="166.2" rx="4" fill="#2563eb"/>
+<text x="1004.2" y="369.8" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">585k</text>
+<rect x="1127.8" y="342.8" width="44.0" height="176.2" rx="4" fill="#2563eb"/>
+<text x="1149.8" y="359.8" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">621k</text>
+<rect x="1273.2" y="334.2" width="44.0" height="184.8" rx="4" fill="#2563eb"/>
+<text x="1295.2" y="351.2" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">651k</text>
+<text x="786.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Solar</text>
+<text x="1174.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Hydro</text>
+<text x="1368.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Storage</text>
+<rect x="48" y="579" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="72.0" y="615.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">By segment (MWh)</text>
+<line x1="102" y1="645.0" x2="684" y2="645.0" stroke="#edf1f5"/>
+<text x="93.0" y="649.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">928k</text>
+<line x1="102" y1="696.8" x2="684" y2="696.8" stroke="#edf1f5"/>
+<text x="93.0" y="700.8" font-size="10" fill="#526174" font-weight="400" text-anchor="end">696k</text>
+<line x1="102" y1="748.5" x2="684" y2="748.5" stroke="#edf1f5"/>
+<text x="93.0" y="752.5" font-size="10" fill="#526174" font-weight="400" text-anchor="end">464k</text>
+<line x1="102" y1="800.2" x2="684" y2="800.2" stroke="#edf1f5"/>
+<text x="93.0" y="804.2" font-size="10" fill="#526174" font-weight="400" text-anchor="end">232k</text>
+<line x1="102" y1="852.0" x2="684" y2="852.0" stroke="#edf1f5"/>
+<text x="93.0" y="856.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">0</text>
+<rect x="177.0" y="679.3" width="44.0" height="172.7" rx="4" fill="#2563eb"/>
+<text x="199.0" y="696.3" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">774k</text>
+<rect x="371.0" y="667.2" width="44.0" height="184.8" rx="4" fill="#2563eb"/>
+<text x="393.0" y="684.2" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">829k</text>
+<rect x="565.0" y="668.8" width="44.0" height="183.2" rx="4" fill="#2563eb"/>
+<text x="587.0" y="685.8" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">821k</text>
+<text x="102.0" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Region North</text>
+<text x="393.0" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Region Central</text>
+<text x="684.0" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Region South</text>
+<rect x="732" y="579" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="756.0" y="615.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Observed vs benchmark</text>
+<text x="786.0" y="635.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">Benchmark (MWh)</text>
+<text x="1368.0" y="879.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">Observed (MWh)</text>
+<line x1="786" y1="645.0" x2="1368" y2="645.0" stroke="#edf1f5"/>
+<line x1="786" y1="696.8" x2="1368" y2="696.8" stroke="#edf1f5"/>
+<line x1="786" y1="748.5" x2="1368" y2="748.5" stroke="#edf1f5"/>
+<line x1="786" y1="800.2" x2="1368" y2="800.2" stroke="#edf1f5"/>
+<line x1="786" y1="852.0" x2="1368" y2="852.0" stroke="#edf1f5"/>
+<circle cx="915.7" cy="816.3" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1034.3" cy="777.4" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1127.7" cy="743.8" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1172.9" cy="727.4" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1159.2" cy="733.1" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1091.8" cy="752.5" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="990.7" cy="789.9" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="885.8" cy="819.3" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="809.2" cy="837.0" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="786.0" cy="852.0" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="827.7" cy="845.8" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="928.4" cy="806.3" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1065.7" cy="752.4" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1206.9" cy="720.6" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1316.8" cy="682.7" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1368.0" cy="645.0" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1348.3" cy="650.6" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1264.4" cy="714.0" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1140.8" cy="740.4" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1013.4" cy="766.4" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="920.3" cy="807.8" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="891.1" cy="820.5" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="938.8" cy="811.3" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1055.9" cy="774.9" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<text x="48.0" y="928.0" font-size="11" fill="#64748b" font-weight="400" text-anchor="start">DEMO DATA  •  Illustrative analysis only; not operational, financial, clinical, or personnel advice.</text>
+<text x="1392.0" y="928.0" font-size="10" fill="#64748b" font-weight="400" text-anchor="end">ANALYTICS PROJECTS  /  PYTHON</text>
+</svg>
