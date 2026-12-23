@@ -21,6 +21,15 @@ DATA_FILES = {
     "commercial_analytics.csv",
     "markets_risk_forecasts.csv",
     "people_health.csv",
+    "50_day_analytics.csv",
+    "commerce_customer.csv",
+    "operations_supply_chain.csv",
+    "sustainability_environment.csv",
+    "workforce_education.csv",
+    "technology_data.csv",
+    "public_services_health.csv",
+    "finance_risk.csv",
+    "social_policy.csv",
 }
 
 
@@ -56,12 +65,14 @@ def save_project_data(
     project: str,
     record_type: str,
     records: Iterable[dict[str, Any]],
+    *,
+    output_dir: Path = DATA_DIR,
 ) -> Path:
     if filename not in DATA_FILES:
         raise ValueError(f"Unsupported consolidated data file: {filename}")
 
-    path = DATA_DIR / filename
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    path = output_dir / filename
+    output_dir.mkdir(parents=True, exist_ok=True)
     existing: list[dict[str, str]] = []
     if path.exists():
         with path.open(newline="", encoding="utf-8") as file:
@@ -210,6 +221,7 @@ def save_dashboard(
     subtitle: str,
     kpis: list[tuple[str, str, str]],
     panels: list[dict[str, Any]],
+    output_dir: Path = VISUALS_DIR,
 ) -> Path:
     """Write a self-contained, image-ready four-panel SVG dashboard."""
     if len(kpis) != 4 or len(panels) != 4:
@@ -250,8 +262,8 @@ def save_dashboard(
         _text(width - 48, 928, "ANALYTICS PROJECTS  /  PYTHON", size=10, color="#64748b", anchor="end"),
         "</svg>",
     ])
-    VISUALS_DIR.mkdir(parents=True, exist_ok=True)
-    path = VISUALS_DIR / filename
+    output_dir.mkdir(parents=True, exist_ok=True)
+    path = output_dir / filename
     path.write_text("\n".join(parts), encoding="utf-8")
     return path
 
