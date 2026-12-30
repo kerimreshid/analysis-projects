@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000" role="img" aria-labelledby="title description">
+<title id="title">Day 20 | Learning effectiveness</title>
+<desc id="description">24-month assessment score review  |  deterministic synthetic data</desc>
+<rect width="100%" height="100%" fill="#f3f6fa"/>
+<text x="48.0" y="62.0" font-size="28" fill="#12233f" font-weight="750" text-anchor="start">Day 20 | Learning effectiveness</text>
+<text x="48.0" y="91.0" font-size="13" fill="#526174" font-weight="400" text-anchor="start">24-month assessment score review  |  deterministic synthetic data</text>
+<rect x="48.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="66.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">OBSERVATIONS</text>
+<text x="66.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">288</text>
+<text x="66.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">monthly category-segment records</text>
+<rect x="388.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="406.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">LATEST PERIOD</text>
+<text x="406.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">82.2 points</text>
+<text x="406.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">2026-12</text>
+<rect x="728.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="746.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">CHANGE</text>
+<text x="746.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">+21.9%</text>
+<text x="746.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">2025-01 to 2026-12</text>
+<rect x="1068.0" y="118" width="324.0" height="102" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="1086.0" y="145.0" font-size="11" fill="#526174" font-weight="600" text-anchor="start">TOP CATEGORY</text>
+<text x="1086.0" y="180.0" font-size="25" fill="#172b4d" font-weight="750" text-anchor="start">Customer care</text>
+<text x="1086.0" y="202.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">79.9 points across period</text>
+<rect x="48" y="246" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="72.0" y="282.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Monthly trend and benchmark</text>
+<line x1="102" y1="312.0" x2="684" y2="312.0" stroke="#edf1f5"/>
+<text x="93.0" y="316.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">86.7</text>
+<line x1="102" y1="363.8" x2="684" y2="363.8" stroke="#edf1f5"/>
+<text x="93.0" y="367.8" font-size="10" fill="#526174" font-weight="400" text-anchor="end">81.4</text>
+<line x1="102" y1="415.5" x2="684" y2="415.5" stroke="#edf1f5"/>
+<text x="93.0" y="419.5" font-size="10" fill="#526174" font-weight="400" text-anchor="end">76.0</text>
+<line x1="102" y1="467.2" x2="684" y2="467.2" stroke="#edf1f5"/>
+<text x="93.0" y="471.2" font-size="10" fill="#526174" font-weight="400" text-anchor="end">70.7</text>
+<line x1="102" y1="519.0" x2="684" y2="519.0" stroke="#edf1f5"/>
+<text x="93.0" y="523.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">65.4</text>
+<polyline points="102.0,499.0 127.3,496.3 152.6,487.0 177.9,466.2 203.2,457.9 228.5,459.2 253.8,461.7 279.1,465.1 304.4,476.3 329.7,462.8 355.0,451.9 380.3,451.5 405.7,420.2 431.0,416.4 456.3,399.6 481.6,370.8 506.9,379.4 532.2,380.2 557.5,380.7 582.8,379.6 608.1,381.9 633.4,389.2 658.7,368.0 684.0,355.7" fill="none" stroke="#2563eb" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="592" cy="301" r="4" fill="#2563eb"/>
+<text x="602.0" y="305.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">Observed</text>
+<polyline points="102.0,477.1 127.3,461.8 152.6,448.7 177.9,439.4 203.2,434.9 228.5,434.4 253.8,436.6 279.1,438.8 304.4,438.8 329.7,434.7 355.0,425.6 380.3,412.1 405.7,396.0 431.0,379.7 456.3,365.8 481.6,356.3 506.9,352.0 532.2,352.3 557.5,355.4 582.8,358.7 608.1,359.5 633.4,355.6 658.7,346.3 684.0,332.0" fill="none" stroke="#0f766e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="686" cy="301" r="4" fill="#0f766e"/>
+<text x="696.0" y="305.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">Benchmark</text>
+<text x="102.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2025-01</text>
+<text x="405.7" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2026-01</text>
+<text x="684.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">2026-12</text>
+<rect x="732" y="246" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="756.0" y="282.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">By category (points)</text>
+<line x1="786" y1="312.0" x2="1368" y2="312.0" stroke="#edf1f5"/>
+<text x="777.0" y="316.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">89.5</text>
+<line x1="786" y1="363.8" x2="1368" y2="363.8" stroke="#edf1f5"/>
+<text x="777.0" y="367.8" font-size="10" fill="#526174" font-weight="400" text-anchor="end">67.1</text>
+<line x1="786" y1="415.5" x2="1368" y2="415.5" stroke="#edf1f5"/>
+<text x="777.0" y="419.5" font-size="10" fill="#526174" font-weight="400" text-anchor="end">44.7</text>
+<line x1="786" y1="467.2" x2="1368" y2="467.2" stroke="#edf1f5"/>
+<text x="777.0" y="471.2" font-size="10" fill="#526174" font-weight="400" text-anchor="end">22.4</text>
+<line x1="786" y1="519.0" x2="1368" y2="519.0" stroke="#edf1f5"/>
+<text x="777.0" y="523.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">0</text>
+<rect x="836.8" y="357.1" width="44.0" height="161.9" rx="4" fill="#2563eb"/>
+<text x="858.8" y="374.1" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">70.0</text>
+<rect x="982.2" y="350.5" width="44.0" height="168.5" rx="4" fill="#2563eb"/>
+<text x="1004.2" y="367.5" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">72.8</text>
+<rect x="1127.8" y="341.9" width="44.0" height="177.1" rx="4" fill="#2563eb"/>
+<text x="1149.8" y="358.9" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">76.6</text>
+<rect x="1273.2" y="334.2" width="44.0" height="184.8" rx="4" fill="#2563eb"/>
+<text x="1295.2" y="351.2" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">79.9</text>
+<text x="786.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Leadership</text>
+<text x="1174.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Safety</text>
+<text x="1368.0" y="542.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Customer care</text>
+<rect x="48" y="579" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="72.0" y="615.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">By segment (points)</text>
+<line x1="102" y1="645.0" x2="684" y2="645.0" stroke="#edf1f5"/>
+<text x="93.0" y="649.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">87.0</text>
+<line x1="102" y1="696.8" x2="684" y2="696.8" stroke="#edf1f5"/>
+<text x="93.0" y="700.8" font-size="10" fill="#526174" font-weight="400" text-anchor="end">65.2</text>
+<line x1="102" y1="748.5" x2="684" y2="748.5" stroke="#edf1f5"/>
+<text x="93.0" y="752.5" font-size="10" fill="#526174" font-weight="400" text-anchor="end">43.5</text>
+<line x1="102" y1="800.2" x2="684" y2="800.2" stroke="#edf1f5"/>
+<text x="93.0" y="804.2" font-size="10" fill="#526174" font-weight="400" text-anchor="end">21.7</text>
+<line x1="102" y1="852.0" x2="684" y2="852.0" stroke="#edf1f5"/>
+<text x="93.0" y="856.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">0</text>
+<rect x="177.0" y="681.3" width="44.0" height="170.7" rx="4" fill="#2563eb"/>
+<text x="199.0" y="698.3" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">71.7</text>
+<rect x="371.0" y="673.3" width="44.0" height="178.7" rx="4" fill="#2563eb"/>
+<text x="393.0" y="690.3" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">75.1</text>
+<rect x="565.0" y="667.2" width="44.0" height="184.8" rx="4" fill="#2563eb"/>
+<text x="587.0" y="684.2" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle">77.6</text>
+<text x="102.0" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Online</text>
+<text x="393.0" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Workshop</text>
+<text x="684.0" y="875.0" font-size="10" fill="#526174" font-weight="400" text-anchor="middle">Coaching</text>
+<rect x="732" y="579" width="660" height="315" rx="14" fill="#ffffff" stroke="#e4eaf1"/>
+<text x="756.0" y="615.0" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Observed vs benchmark</text>
+<text x="786.0" y="635.0" font-size="10" fill="#526174" font-weight="400" text-anchor="start">Benchmark (points)</text>
+<text x="1368.0" y="879.0" font-size="10" fill="#526174" font-weight="400" text-anchor="end">Observed (points)</text>
+<line x1="786" y1="645.0" x2="1368" y2="645.0" stroke="#edf1f5"/>
+<line x1="786" y1="696.8" x2="1368" y2="696.8" stroke="#edf1f5"/>
+<line x1="786" y1="748.5" x2="1368" y2="748.5" stroke="#edf1f5"/>
+<line x1="786" y1="800.2" x2="1368" y2="800.2" stroke="#edf1f5"/>
+<line x1="786" y1="852.0" x2="1368" y2="852.0" stroke="#edf1f5"/>
+<circle cx="786.0" cy="852.0" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="847.4" cy="848.1" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="900.1" cy="834.7" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="937.2" cy="804.7" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="955.5" cy="792.7" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="957.2" cy="794.6" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="948.7" cy="798.1" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="939.6" cy="803.0" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="939.5" cy="819.3" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="956.2" cy="799.7" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="992.6" cy="784.1" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1046.7" cy="783.5" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1111.4" cy="738.3" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1176.8" cy="732.7" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1232.6" cy="708.5" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1270.7" cy="666.8" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1288.0" cy="679.3" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1286.6" cy="680.4" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1274.1" cy="681.1" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1260.9" cy="679.6" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1257.9" cy="682.8" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1273.4" cy="693.4" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1310.9" cy="662.8" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<circle cx="1368.0" cy="645.0" r="3.3" fill="#2563eb" fill-opacity=".52"/>
+<text x="48.0" y="928.0" font-size="11" fill="#64748b" font-weight="400" text-anchor="start">DEMO DATA  •  Illustrative analysis only; not operational, financial, clinical, or personnel advice.</text>
+<text x="1392.0" y="928.0" font-size="10" fill="#64748b" font-weight="400" text-anchor="end">ANALYTICS PROJECTS  /  PYTHON</text>
+</svg>
